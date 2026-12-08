@@ -1,0 +1,2 @@
+# tekshirchi
+bu sayt
